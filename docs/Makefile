@@ -4,14 +4,14 @@
 # You can set these variables from the command line, and also
 # from the environment for the first two.
 SPHINXOPTS    ?=
-LANG    ?=ja
+DOC_LANG    ?=ja
 SPHINXBUILD   ?= poetry run sphinx-build
 SOURCEDIR     = ./
 BUILDDIR      = build
 
 # Put it first so that "make" without argument is like "make help".
 help:
-	@$(SPHINXBUILD) -M help "$(SOURCEDIR)/tutorials/$(LANG)" "$(BUILDDIR)" $(SPHINXOPTS) $(O)
+	@$(SPHINXBUILD) -M help "$(SOURCEDIR)/tutorials/$(DOC_LANG)" "$(BUILDDIR)" $(SPHINXOPTS) $(O)
 
 .PHONY: help Makefile
 
@@ -19,6 +19,6 @@ help:
 # "make mode" option.  $(O) is meant as a shortcut for $(SPHINXOPTS).
 %: Makefile
 	rm -rf "./$(BUILDDIR)"
-	@$(SPHINXBUILD) -M $@ "$(SOURCEDIR)/tutorials/$(LANG)" "$(BUILDDIR)" $(SPHINXOPTS) $(O)
-	cp -r "../tutorials/$(LANG)/output" "$(BUILDDIR)/html/output"
+	@$(SPHINXBUILD) -M $@ "$(SOURCEDIR)/tutorials/$(DOC_LANG)" "$(BUILDDIR)" $(SPHINXOPTS) $(O)
+	cp -r "../tutorials/$(DOC_LANG)/output" "$(BUILDDIR)/html/output"
 	cp "./_static/js/plotly.js" "$(BUILDDIR)/html/"

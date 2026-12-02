@@ -3,8 +3,11 @@
 	<nav class="md-header-nav md-grid">
 	  <div class="md-flex navheader">
 		<div class="md-flex__cell md-flex__cell--shrink">
-		  <a href="https://matlantis.com" title="{{ docstitle|e }}"
-			 class="md-header-nav__button md-logo">
+		{% if language == "ja" or language == "JA" %}
+		  <a href="https://matlantis.com/ja" title="{{ docstitle|e }}" class="md-header-nav__button md-logo">
+		{% else %}
+		  <a href="https://matlantis.com" title="{{ docstitle|e }}" class="md-header-nav__button md-logo">
+		{% endif %}
 			{% if theme_logo_icon|e %}
 			  <i class="md-icon">{{ theme_logo_icon }}</i>
 			{% elif logo %}
@@ -26,9 +29,9 @@
 		</div>
 		<div class="md-flex__cell md-flex__cell--shrink">
 			<div style="width: 85px; height: 57px; font-size: 16px; line-height: 57px;">
-				<a href="https://docs.matlantis.com/atomistic-simulation-tutorial/ja/" hreflang="ja">JA</a>
+				<a href="https://docs.matlantis.com/atomistic-simulation-tutorial/ja/" hreflang="ja" class="internal">JA</a>
 				|
-				<a href="https://docs.matlantis.com/atomistic-simulation-tutorial/en/" hreflang="en">EN</a>
+				<a href="https://docs.matlantis.com/atomistic-simulation-tutorial/en/" hreflang="en" class="internal">EN</a>
 			</div>
 		</div>
 		<div class="md-flex__cell md-flex__cell--shrink">

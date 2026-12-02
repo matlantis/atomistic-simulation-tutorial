@@ -20,9 +20,9 @@
 project = "Atomistic Simulation Tutorial"
 html_title = "Atomistic Simulation Tutorial"
 copyright = (
-    "Preferred Computational Chemistry, Inc."
+    "Matlantis Corp."
 )
-author = 'Preferred Computational Chemistry, Inc.'
+author = 'Matlantis Corp.'
 
 
 # -- General configuration ---------------------------------------------------
@@ -78,7 +78,7 @@ html_show_sphinx = False
 # material theme options (see theme.conf for more information)
 html_theme_options = {
     # "base_url": "",
-    "repo_url": "https://github.com/matlantis-pfcc/atomistic-simulation-tutorial",
+    "repo_url": "https://github.com/matlantis/atomistic-simulation-tutorial",
     "repo_name": "Github",
     # "google_analytics_account": "TBD",
     "html_minify": False,  # Should not turn on because nglviewer widget will be broken by this setting
@@ -89,7 +89,7 @@ html_theme_options = {
     "color_primary": "blue",
     "color_accent": "blue-grey",
     # "touch_icon": "TBD",
-    "theme_color": "#003790",
+    "theme_color": "#083091",
     "master_doc": False,
     "nav_links": [
         {"href": "index", "internal": True, "title": "Top"},
